@@ -1,7 +1,8 @@
 @use '@common-styles/mixins';
 
 .violet-theme {
-  .accordion {
+  .accordion,
+  .accordion-animated {
     &__item {
       @include mixins.border-gradient(
         bottom,
@@ -20,6 +21,25 @@
         border-bottom-right-radius: var(--border-radius);
         border-bottom-left-radius: var(--border-radius);
         border-bottom: none;
+      }
+
+      &[open] {
+        .accordion__heading::after,
+        .accordion-animated__heading::after {
+          transform: rotate(180deg);
+        }
+
+        .accordion__content,
+        .accordion-animated__content {
+          border-top: none;
+          padding: var(--spacing-sm);
+          background-color: var(--color-bg);
+        }
+
+        .accordion__heading,
+        .accordion-animated__heading {
+          color: var(--gradient-blue);
+        }
       }
     }
 
@@ -40,20 +60,6 @@
         border: none;
         transform: inherit;
       }
-    }
-
-    &__item[open] .accordion__heading::after {
-      transform: rotate(180deg);
-    }
-
-    &__item[open] .accordion__content {
-      border-top: none;
-      padding: var(--spacing-sm);
-      background-color: var(--color-bg);
-    }
-
-    &__item[open] .accordion__heading {
-      color: var(--gradient-blue);
     }
   }
 }

@@ -1,0 +1,17 @@
+{
+  "title": "Animated Accordion component",
+  "accordion": [
+    {
+      "heading": "Animated Accordion, Option One",
+      "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam odio nisl, rhoncus ac leo et, euismod malesuada ligula. Vivamus quis vulputate ante. Vivamus laoreet, eros ut lacinia sagittis, erat sem efficitur ligula, at volutpat quam dui ut magna. In hac habitasse platea dictumst. Aliquam at luctus ante. Nullam nec arcu et nulla blandit vehicula. Ut pellentesque velit justo, eu euismod augue laoreet eget. Morbi dictum, ante non luctus pellentesque, purus nulla luctus lorem, non cursus nisi orci at urna. Aliquam erat volutpat. Phasellus ullamcorper varius justo, ut elementum quam suscipit at. Nam ac justo sit amet odio bibendum dignissim. Donec eget turpis vel ante vehicula consequat. Maecenas eleifend non nulla viverra bibendum. Vestibulum pretium ac libero quis tincidunt. Duis est magna, ornare ac ultricies non, placerat quis velit. Duis augue ipsum, cursus vel condimentum sed, luctus ut libero.</p>"
+    },
+    {
+      "heading": "Animated Accordion, Option Two",
+      "content": "<p>Duis aliquet quam ex, id ultricies quam mattis ut. Nam dignissim dignissim tellus, nec rutrum purus. Integer sit amet mi enim. Sed eget purus id ex tincidunt suscipit ut eu dui. Nulla euismod, ligula id viverra rhoncus, lectus libero vehicula eros, id interdum metus diam nec felis. Mauris venenatis sapien lectus, ac ornare odio sodales a. Morbi ut malesuada sem. Donec eros dolor, pellentesque in dictum ac, hendrerit sed lectus. Duis sollicitudin augue tortor, id auctor felis egestas vitae. Vestibulum ultricies consequat nibh, et interdum purus varius quis. Sed magna urna, eleifend quis dapibus sit amet, blandit sed metus. Suspendisse in convallis purus. Donec euismod felis ut risus gravida, vel suscipit lectus placerat. Donec non hendrerit odio, sit amet laoreet purus.</p>"
+    },
+    {
+      "heading": "Animated Accordion, Option Three",
+      "content": "<p>Quisque quis velit est. Maecenas blandit rutrum sem, quis lobortis nunc pretium quis. Vestibulum tempor quam vel orci aliquam egestas. Proin tincidunt lorem neque, suscipit tincidunt lectus aliquam at. Aliquam maximus massa et justo auctor sollicitudin. Aliquam erat volutpat. Aliquam rutrum ex vel justo rutrum laoreet. Aliquam sed volutpat massa. Ut rhoncus libero nisl, ac fringilla magna fermentum et. Sed rhoncus nisi at ullamcorper congue. Morbi metus ligula, euismod nec malesuada nec, tempor sed lacus.</p>"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ export default async function () {
       <!--@@ cmp edge-dxp-comp-lib/image-text-row @@-->
       <!--@@ cmp edge-dxp-comp-lib/cards-manual @@-->
       <!--@@ cmp edge-dxp-comp-lib/accordion @@-->
+      <!--@@ cmp edge-dxp-comp-lib/animated-accordion @@-->
       <!--@@ cmp edge-dxp-comp-lib/cards-matrix @@-->
       <!--@@ cmp edge-dxp-comp-lib/blockquote @@-->
       <!--@@ cmp edge-dxp-comp-lib/cards-root @@-->
